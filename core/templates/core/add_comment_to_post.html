@@ -1,0 +1,15 @@
+{% extends 'core/base.html' %} {% block content %}
+<div class="container mt-4">
+    <h1>New comment</h1>
+
+    <form method="POST">
+        {% csrf_token %} {% for field in form %}
+        <div class="mb-3">
+            {{ field.label_tag }} {{ field }} {{ field.errors }}
+        </div>
+        {% endfor %}
+
+        <button type="submit" class="btn btn-secondary">Send</button>
+    </form>
+</div>
+{% endblock %}
