@@ -25,7 +25,7 @@ SECRET_KEY = "django-insecure-$bvozu-ja&gitb_1hbr*y%^o@e6jd!i=*e-4gyzp@$pkqc4cw6
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['django-blog-bod7.onrender.com']
 
 
 # Application definition
